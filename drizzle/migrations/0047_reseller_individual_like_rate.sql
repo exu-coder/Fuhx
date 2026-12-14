@@ -1,0 +1,1 @@
+ALTER TABLE public.tcp_resellers ADD COLUMN IF NOT EXISTS like_rate numeric CHECK (like_rate IS NULL OR (like_rate > 0 AND like_rate <= 1000));

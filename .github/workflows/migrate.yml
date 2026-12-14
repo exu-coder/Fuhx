@@ -1,0 +1,15 @@
+name: Run migrations
+on: workflow_dispatch
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run all migrations
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          for f in $(ls drizzle/migrations/*.sql | sort); do
+            echo "== $f"
+            psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f "$f" || exit 1
+          done

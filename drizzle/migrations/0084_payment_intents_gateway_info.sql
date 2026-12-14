@@ -1,0 +1,2 @@
+ALTER TABLE public.payment_intents ADD COLUMN IF NOT EXISTS gateway_info jsonb;
+COMMENT ON COLUMN public.payment_intents.gateway_info IS 'Display-only details from the verified NagorikPay response (method, masked sender, fee, provider time). Never used for settlement.';

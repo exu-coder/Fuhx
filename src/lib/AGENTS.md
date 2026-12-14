@@ -1,0 +1,18 @@
+- Activity trail purge (3 days) runs in stuck-order job; direct cron SQL is denied.
+- Entry popup supports `ends_at` + queued `after` via `popup-rules.ts`, so a timed promo restores the previous popup without a cron job.
+- Customer order lists poll only while a row is active (`poll-rules.ts`), keeping backend usage low.
+- Inngest events go through `sendInngestEvent` (`like-queue.server.ts`): `INNGEST_EVENT_KEY` sends direct, else Lovable gateway; self-host env map is in root `ENV_SETUP.md`/`.env.example`.
+- Reseller Glory wallet access is a per-reseller flag checked server-side in `buyGlory` via `gloryWalletAllowed`, so the UI toggle alone never grants wallet purchases.
+- Live visitors: `live.functions.ts` heartbeat (60s, visible tabs) upserts service-only `live_visitors`; `admin_live_stats` purges >1h rows on read, so no cron. Display-only, never trusted.
+- Admin → user messages go through `support.server.ts` `adminMessageUser` (web panel + Telegram `rp:`), so both paths create the thread and bump `user_unread` identically.
+- Admin Bonus balance changes use service-only `admin_adjust_bonus` via `adjustUserBonus` (never below 0); Main stays on `adjustUserBalance` (Telegram users → Firebase).
+- Same buyer+UID auto-like orders merge via service-only `merge_auto_like_order` (row-locked, idempotent; merged rows get status `merged`/`merged_into`); daily enqueue picks one package per UID, so packages never split a UID's daily limit.
+- Different buyers on one UID: `auto_like_uid_head` (oldest active package) is the only one sent (`enqueueSubscription` guard + daily DISTINCT ON); `my_uid_queue` exposes likes counts only to the owner, so money/refunds stay per package and no buyer details leak.
+- Page-gate switches (site_down + geo) come from one 30s-cached read in `gate-settings.server.ts`; never share in-flight promises across requests, because the server runtime cancels I/O that outlives its request.
+- First load: `router.tsx` dehydrates the QueryClient (no double fetch); `/` waits ≤700ms for data then streams its skeleton, and its HTML sends `s-maxage=30` (start.ts) for the Cloudflare edge.
+- API `day=N` orders are quoted in `quoteOrder` as an N-day membership at `custom_price_per_220` (reseller rate applies) and validated by `parseApiDays` in `api-rules.ts` both in the route and the quote, so a direct caller can never buy below the 7-day minimum.
+- Like API no-balance lock uses `tool_hits` (`fail:nobal:*` counts + `lock:nobal:*` row, 10/min → 5 min) checked before any quote, and alerts Telegram only when the lock is set, so spam never floods the owner chat.
+- Unlimited balance: SQL `can_overdraw` (baki account or admin role) gates every wallet debit (`place_order`, `glory_wallet_charge`, `prepare_tcp_order_v2`, `reserve_sms`) and `isCreditUser` mirrors it for Firebase debits, so one rule decides who may go below zero.
+- Owner bot FFGlory orders (`adminGloryOrder`) record `paid` 0 so a refund can never credit a balance for the owner's own stock.
+- Stuck-order cron (`stuck-rules.ts`): one grouped alert per new stuck order; never moves money.
+- Admin insight panels (Banned Users, API Monitor, VIP Leaderboard) read through `admin-insights.server.ts` with paged reads (Data API 1000-row cap) and pure math in `insights-rules.ts`; they are read-only, and unban reuses `setBanned`, so no new money or ban path exists.

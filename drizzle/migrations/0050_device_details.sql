@@ -1,0 +1,1 @@
+ALTER TABLE public.user_devices ADD COLUMN IF NOT EXISTS model text, ADD COLUMN IF NOT EXISTS platform text, ADD COLUMN IF NOT EXISTS browser text, ADD COLUMN IF NOT EXISTS ip text, ADD COLUMN IF NOT EXISTS country text, ADD COLUMN IF NOT EXISTS user_agent text;

@@ -1,0 +1,1 @@
+UPDATE public.profiles SET setup_done = false WHERE avatar_url IS NULL OR coalesce(trim(display_name),'') = '' OR display_name ~* '^(tg)?\d+$';

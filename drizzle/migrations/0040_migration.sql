@@ -1,0 +1,1 @@
+alter table public.tcp_config add column if not exists reseller_like_rate numeric not null default 4 check (reseller_like_rate > 0 and reseller_like_rate <= 1000);

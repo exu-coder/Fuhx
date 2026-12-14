@@ -1,0 +1,3 @@
+CREATE OR REPLACE FUNCTION public.email_registered(_email text) RETURNS boolean LANGUAGE sql STABLE SECURITY DEFINER SET search_path = public AS $$ SELECT EXISTS (SELECT 1 FROM auth.users WHERE lower(email) = lower(trim(_email)) AND (email_confirmed_at IS NOT NULL OR encrypted_password IS NULL OR encrypted_password = '')) $$;
+REVOKE ALL ON FUNCTION public.email_registered(text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.email_registered(text) TO service_role;

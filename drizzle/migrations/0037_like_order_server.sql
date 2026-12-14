@@ -1,0 +1,2 @@
+ALTER TABLE public.orders ADD COLUMN IF NOT EXISTS server_name text NOT NULL DEFAULT 'BD';
+COMMENT ON COLUMN public.orders.server_name IS 'Validated delivery region; API orders persist server_name before queue dispatch. Existing website orders default BD.';

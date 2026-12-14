@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "ARAFAT SHOP",
+  "short_name": "ARAFAT",
+  "description": "Free Fire likes in Bangladesh - ARAFAT SHOP",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EFE9E1",
+  "theme_color": "#3D7EAE",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

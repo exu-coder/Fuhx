@@ -1,0 +1,17 @@
+CREATE OR REPLACE FUNCTION public.admin_refund_auto_like(_sub uuid, _admin uuid, _ip text)
+ RETURNS numeric LANGUAGE plpgsql SECURITY DEFINER SET search_path TO 'public'
+AS $function$
+DECLARE s public.auto_like_subscriptions; r numeric;
+BEGIN
+ SELECT * INTO s FROM public.auto_like_subscriptions WHERE id=_sub AND status IN ('active','paused') FOR UPDATE;
+ IF NOT FOUND THEN RAISE EXCEPTION 'NOT_REFUNDABLE'; END IF;
+ r := CASE WHEN s.likes_total>0 THEN round(s.order_price * s.likes_left / s.likes_total, 2) ELSE 0 END;
+ UPDATE public.auto_like_subscriptions SET status='cancelled', likes_left=0 WHERE id=_sub;
+ UPDATE public.like_delivery_queue SET status='cancelled', finished_at=now() WHERE subscription_id=_sub AND status='pending';
+ UPDATE public.profiles SET balance=balance+r, total_spend=GREATEST(total_spend-r,0) WHERE id=s.user_id;
+ UPDATE public.orders SET refunded_amount=refunded_amount+r, status=CASE WHEN r>=price THEN 'refunded' ELSE 'completed' END, delivered_likes=s.likes_total-s.likes_left, updated_at=now() WHERE id=s.order_id;
+ INSERT INTO public.admin_audit_log(admin_id,action,target,details,ip) VALUES(_admin,'autolike_refund',_sub::text,jsonb_build_object('amount',r,'likes_left',s.likes_left),_ip);
+ RETURN r;
+END $function$;
+REVOKE ALL ON FUNCTION public.admin_refund_auto_like(uuid,uuid,text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.admin_refund_auto_like(uuid,uuid,text) TO service_role;

@@ -1,0 +1,1 @@
+DELETE FROM public.banned_devices WHERE device_id = 'test-device-0000000000001';

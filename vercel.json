@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "bun install",
+  "buildCommand": "NITRO_PRESET=vercel bun run build",
+  "crons": [
+    { "path": "/api/public/jobs/auto-like", "schedule": "30 22 * * *" }
+  ]
+}

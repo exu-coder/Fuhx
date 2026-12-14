@@ -1,0 +1,706 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791962161746,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791962291136,
+      "tag": "0001_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1791963325506,
+      "tag": "0002_multi_category_catalog",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1791963604337,
+      "tag": "0003_atomic_manual_fulfillment",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1791964007206,
+      "tag": "0004_secure_gateway_payments",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1791972706728,
+      "tag": "0005_settings_public_keys_category_images",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1791989140324,
+      "tag": "0006_profile_phone",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1791992752026,
+      "tag": "0007_admin_devices_auto_like",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1791993796646,
+      "tag": "0008_delivered_likes_billing_admin_tools",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1792033691369,
+      "tag": "0009_package_image",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1792041001817,
+      "tag": "0010_profile_language",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1792046395739,
+      "tag": "0011_support_messenger",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1792053999121,
+      "tag": "0012_turnstile_verification",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1792055493873,
+      "tag": "0013_direct_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1792055512371,
+      "tag": "0014_avatar_data_validation",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1792055600000,
+      "tag": "0015_drop_avatar_public_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1792080521077,
+      "tag": "0016_approve_admin_device_atomic_limit",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1792231625748,
+      "tag": "0017_like_unit_200_admin_controls",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1792285166690,
+      "tag": "0018_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1792337074887,
+      "tag": "0019_security_alerts_referral_deposits_chat_retention",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1792352575781,
+      "tag": "0020_deposit_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1792405792586,
+      "tag": "0021_telegram_login_firebase_balance",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1792405951682,
+      "tag": "0022_place_order_telegram_v2_text_product",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1792407875398,
+      "tag": "0023_like_api_quota_modes",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1792410410779,
+      "tag": "0024_home_sections",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1792413619994,
+      "tag": "0025_like_api_bot_parity_and_tool_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1792417558279,
+      "tag": "0026_serialized_like_delivery_queue",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1792417876050,
+      "tag": "0027_like_queue_recovery_and_daily_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1792418114716,
+      "tag": "0028_like_queue_carry_forward_cap",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1792468320439,
+      "tag": "0029_tcp_bot_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1792468603268,
+      "tag": "0030_tcp_dispatch_safety",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1792468651173,
+      "tag": "0031_tcp_recovery_controls",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1792477621462,
+      "tag": "0032_custom_sms",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1792487028714,
+      "tag": "0033_banned_devices",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1792487092309,
+      "tag": "0034_user_devices",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1792487421460,
+      "tag": "0035_remove_test_ban_row",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1792559695906,
+      "tag": "0036_api_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1792560658584,
+      "tag": "0037_like_order_server",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1792562450203,
+      "tag": "0038_like_api_atomic_guards",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1792590498114,
+      "tag": "0039_tcp_instant_pay",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1792600371647,
+      "tag": "0040_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1792610000000,
+      "tag": "0041_like_limit_reset_fix",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "7",
+      "when": 1792602231392,
+      "tag": "0042_fix_like_queue_reset_where",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1792611571465,
+      "tag": "0043_recent_orders_customer_name",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1792613554806,
+      "tag": "0044_tool_nonces",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1792643486372,
+      "tag": "0045_recent_orders_hide_resellers",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1792833267994,
+      "tag": "0046_autolike_refund_cancel_queue",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1793255809094,
+      "tag": "0047_reseller_individual_like_rate",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1793518438866,
+      "tag": "0048_admin_refund_tcp_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1793899858195,
+      "tag": "0049_banner_link_url",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "7",
+      "when": 1793906825531,
+      "tag": "0050_device_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "7",
+      "when": 1793910482768,
+      "tag": "0051_avatar_rate_limit",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1793913367578,
+      "tag": "0052_add_performance_indexes",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "7",
+      "when": 1793914915835,
+      "tag": "0053_tcp_spec_v53",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "7",
+      "when": 1794048248900,
+      "tag": "0054_auth_events",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "7",
+      "when": 1794213000165,
+      "tag": "0055_sms_reseller_price",
+      "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "7",
+      "when": 1794216164521,
+      "tag": "0056_refund_telegram_aware",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "7",
+      "when": 1794216189736,
+      "tag": "0057_refund_inflight_states",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "7",
+      "when": 1794216491727,
+      "tag": "0058_api_burst_lock",
+      "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "7",
+      "when": 1794218853902,
+      "tag": "0059_refund_events",
+      "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "7",
+      "when": 1794384207529,
+      "tag": "0060_remove_first_user_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "7",
+      "when": 1794384652419,
+      "tag": "0061_recent_orders_strict_mask",
+      "breakpoints": true
+    },
+    {
+      "idx": 62,
+      "version": "7",
+      "when": 1794387295061,
+      "tag": "0062_payment_expiry_and_balance_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 63,
+      "version": "7",
+      "when": 1794504903151,
+      "tag": "0063_like_unit_220",
+      "breakpoints": true
+    },
+    {
+      "idx": 64,
+      "version": "7",
+      "when": 1794504915425,
+      "tag": "0064_like_packages_220",
+      "breakpoints": true
+    },
+    {
+      "idx": 65,
+      "version": "7",
+      "when": 1794505370204,
+      "tag": "0065_autolike_remainder_refund",
+      "breakpoints": true
+    },
+    {
+      "idx": 66,
+      "version": "7",
+      "when": 1794505386274,
+      "tag": "0066_autolike_remainder_notified",
+      "breakpoints": true
+    },
+    {
+      "idx": 67,
+      "version": "7",
+      "when": 1794505866671,
+      "tag": "0067_disable_same_day_like_retry",
+      "breakpoints": true
+    },
+    {
+      "idx": 68,
+      "version": "7",
+      "when": 1794563075358,
+      "tag": "0068_credit_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 69,
+      "version": "7",
+      "when": 1794642920357,
+      "tag": "0069_bonus_balance",
+      "breakpoints": true
+    },
+    {
+      "idx": 70,
+      "version": "7",
+      "when": 1794650934303,
+      "tag": "0070_ffglory_credits",
+      "breakpoints": true
+    },
+    {
+      "idx": 71,
+      "version": "7",
+      "when": 1794653275785,
+      "tag": "0071_glory_instant_pay",
+      "breakpoints": true
+    },
+    {
+      "idx": 72,
+      "version": "7",
+      "when": 1794654351340,
+      "tag": "0072_glory_instant_pay_reapply",
+      "breakpoints": true
+    },
+    {
+      "idx": 73,
+      "version": "7",
+      "when": 1794655891237,
+      "tag": "0073_harden_has_role",
+      "breakpoints": true
+    },
+    {
+      "idx": 74,
+      "version": "7",
+      "when": 1794655922480,
+      "tag": "0074_has_role_allow_anon_self_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 75,
+      "version": "7",
+      "when": 1794659449350,
+      "tag": "0075_main_balance_first",
+      "breakpoints": true
+    },
+    {
+      "idx": 76,
+      "version": "7",
+      "when": 1794665000645,
+      "tag": "0076_no_referral_for_resellers",
+      "breakpoints": true
+    },
+    {
+      "idx": 77,
+      "version": "7",
+      "when": 1794667172625,
+      "tag": "0077_support_message_images",
+      "breakpoints": true
+    },
+    {
+      "idx": 78,
+      "version": "7",
+      "when": 1794833055159,
+      "tag": "0078_tcp_fixed_prices",
+      "breakpoints": true
+    },
+    {
+      "idx": 79,
+      "version": "7",
+      "when": 1794834813232,
+      "tag": "0079_tcp_voice_bot",
+      "breakpoints": true
+    },
+    {
+      "idx": 80,
+      "version": "7",
+      "when": 1794901259090,
+      "tag": "0080_payment_link_30_minutes",
+      "breakpoints": true
+    },
+    {
+      "idx": 81,
+      "version": "7",
+      "when": 1794912938327,
+      "tag": "0081_profile_setup",
+      "breakpoints": true
+    },
+    {
+      "idx": 82,
+      "version": "7",
+      "when": 1794913753061,
+      "tag": "0082_reset_setup_for_incomplete_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 83,
+      "version": "7",
+      "when": 1794914500985,
+      "tag": "0083_email_registered_check",
+      "breakpoints": true
+    },
+    {
+      "idx": 84,
+      "version": "7",
+      "when": 1794989274189,
+      "tag": "0084_payment_intents_gateway_info",
+      "breakpoints": true
+    },
+    {
+      "idx": 85,
+      "version": "7",
+      "when": 1795098335382,
+      "tag": "0085_user_activity",
+      "breakpoints": true
+    },
+    {
+      "idx": 86,
+      "version": "7",
+      "when": 1795149262544,
+      "tag": "0086_coupon_bonus_target",
+      "breakpoints": true
+    },
+    {
+      "idx": 87,
+      "version": "7",
+      "when": 1795193361312,
+      "tag": "0087_avatar_turnstile_3day",
+      "breakpoints": true
+    },
+    {
+      "idx": 88,
+      "version": "7",
+      "when": 1795231095450,
+      "tag": "0088_deposits_lockdown",
+      "breakpoints": true
+    },
+    {
+      "idx": 89,
+      "version": "7",
+      "when": 1795687004383,
+      "tag": "0089_referral_firebase_delivery",
+      "breakpoints": true
+    },
+    {
+      "idx": 90,
+      "version": "7",
+      "when": 1795748703481,
+      "tag": "0090_owner_database_backup",
+      "breakpoints": true
+    },
+    {
+      "idx": 91,
+      "version": "7",
+      "when": 1795761375586,
+      "tag": "0091_reseller_glory_wallet",
+      "breakpoints": true
+    },
+    {
+      "idx": 92,
+      "version": "7",
+      "when": 1795806480661,
+      "tag": "0092_live_visitors_and_bonus_adjust",
+      "breakpoints": true
+    },
+    {
+      "idx": 93,
+      "version": "7",
+      "when": 1795860811311,
+      "tag": "0093_merge_same_uid_auto_like",
+      "breakpoints": true
+    },
+    {
+      "idx": 94,
+      "version": "7",
+      "when": 1795861658103,
+      "tag": "0094_uid_queue_cross_user",
+      "breakpoints": true
+    },
+    {
+      "idx": 95,
+      "version": "7",
+      "when": 1795899435391,
+      "tag": "0095_export_auth_credentials",
+      "breakpoints": true
+    },
+    {
+      "idx": 96,
+      "version": "7",
+      "when": 1795988483611,
+      "tag": "0096_admin_unlimited_balance",
+      "breakpoints": true
+    },
+    {
+      "idx": 97,
+      "version": "7",
+      "when": 1796158894091,
+      "tag": "0097_email_otp_codes",
+      "breakpoints": true
+    },
+    {
+      "idx": 98,
+      "version": "7",
+      "when": 1796183522986,
+      "tag": "0098_avatar_local_icons",
+      "breakpoints": true
+    },
+    {
+      "idx": 99,
+      "version": "7",
+      "when": 1796187033085,
+      "tag": "0099_avatar_local_urls",
+      "breakpoints": true
+    }
+  ]
+}

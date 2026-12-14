@@ -1,0 +1,1 @@
+ALTER TABLE public.tcp_resellers ADD COLUMN IF NOT EXISTS glory_wallet boolean NOT NULL DEFAULT false;
